@@ -5,8 +5,7 @@ Projeto do desafio de Excel da DIO, inspirado nas etapas apresentadas pelo exper
 ## Arquivos
 
 - [simulador-fiis.xlsx](simulador-fiis.xlsx): planilha com os cálculos, controles, gráficos e tabela de apoio.
-- [imagens](imagens/): evidências da mesma simulação nos perfis Conservador e Arrojado.
-
+- Imagens: evidências da simulação nos perfis Conservador e Arrojado.
 ## Como usar
 
 1. Abra a planilha no Excel e selecione a aba **Painel**.
@@ -128,15 +127,15 @@ Ambas as imagens usam as mesmas premissas: aporte mensal de R$ 1.000,00, prazo d
 
 ### Perfil Conservador
 
-![Visualização da planilha com perfil Conservador](imagens/perfil-conservador.png)
+![Visualização da planilha com perfil Conservador](perfil-conservador.png)
 
 ### Perfil Arrojado
 
-![Visualização da planilha com perfil Arrojado](imagens/perfil-arrojado.png)
+![Visualização da planilha com perfil Arrojado](perfil-arrojado.png)
 
 ### Tabela de apoio
 
-![Visualização da aba Perfis](imagens/apoio-perfis.png)
+![Visualização da aba Perfis](apoio-perfis.png)
 
 As imagens foram geradas a partir do workbook recalculado; a seleção dos perfis foi alterada sem mudar as demais premissas.
 
